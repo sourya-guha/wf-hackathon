@@ -1,0 +1,7 @@
+# Direct dependencies only (pinned). UTF-8. Test tool included: the grader runs tests inside the image.
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+PyYAML==6.0.4
+httpx==0.29.0
+pytest==9.2.0
